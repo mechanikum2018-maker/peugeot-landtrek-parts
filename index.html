@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запчастини до ходової PEUGEOT LANDTREK</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in-up {
+      opacity: 0;
+      animation: fadeInUp 1s ease forwards;
+    }
+    .delay-1 { animation-delay: 0.3s; }
+    .delay-2 { animation-delay: 0.6s; }
+    .delay-3 { animation-delay: 0.9s; }
+    .delay-4 { animation-delay: 1.2s; }
+    .delay-5 { animation-delay: 1.5s; }
+    .delay-6 { animation-delay: 1.8s; }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+  <!-- Hero -->
+  <section class="relative h-[80vh] flex flex-col items-center justify-center text-center text-white overflow-hidden">
+    <img src="https://i.postimg.cc/fyjm0vXd/PEUGEOT-LANDTREK-2-1024x681.jpg" 
+         alt="Peugeot Landtrek" 
+         class="absolute inset-0 w-full h-full object-cover brightness-50">
+    <div class="relative z-10 px-4 fade-in-up">
+      <h1 class="text-4xl md:text-6xl font-bold drop-shadow-lg">
+        Запчастини до ходової частини PEUGEOT LANDTREK
+      </h1>
+      <p class="mt-4 text-lg md:text-2xl drop-shadow-lg">
+        Якісні аналоги за доступною ціною. Доставка по Україні.
+      </p>
+    </div>
+  </section>
+
+  <!-- Запчастини -->
+  <section class="max-w-6xl mx-auto py-16 px-4">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden fade-in-up delay-1">
+        <img src="https://i.postimg.cc/qB6FCHWX/1.png" alt="Амортизатори" class="w-full object-contain">
+        <div class="p-4 text-center font-semibold">Амортизатори (передні та задні)</div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden fade-in-up delay-2">
+        <img src="https://i.postimg.cc/jjk8LMXF/2.png" alt="Пружини" class="w-full object-contain">
+        <div class="p-4 text-center font-semibold">Пружини</div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden fade-in-up delay-3">
+        <img src="https://i.postimg.cc/wvC0k3n5/3.png" alt="Важіль нижній" class="w-full object-contain">
+        <div class="p-4 text-center font-semibold">Важіль нижній (зі змінною шаровою опорою)</div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden fade-in-up delay-4">
+        <img src="https://i.postimg.cc/PxpSZ1Vr/4.png" alt="Важіль верхній" class="w-full object-contain">
+        <div class="p-4 text-center font-semibold">Важіль верхній (зі змінною шаровою опорою)</div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden fade-in-up delay-5">
+        <img src="https://i.postimg.cc/8z4XVprD/5.jpg" alt="Накінечник рульовий" class="w-full object-contain">
+        <div class="p-4 text-center font-semibold">Накінечник рульовий</div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden fade-in-up delay-6">
+        <img src="https://i.postimg.cc/v8nPZL60/6.png" alt="Тяга рульова" class="w-full object-contain">
+        <div class="p-4 text-center font-semibold">Тяга рульова</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакти + кнопка -->
+  <section class="bg-blue-900 text-white py-12 px-4 fade-in-up delay-6">
+    <div class="max-w-2xl mx-auto text-center space-y-4">
+      <p class="text-xl font-semibold">Контактний номер:</p>
+      <p class="text-2xl">Ярослав <a href="tel:+380933797973" class="underline hover:text-yellow-300">+380 93 379‑7973</a></p>
+      <button onclick="openModal()" class="mt-4 bg-yellow-400 text-black font-bold px-6 py-3 rounded-xl hover:bg-yellow-500 transition">
+        Передзвоніть мені
+      </button>
+    </div>
+  </section>
+
+  <!-- Модальне вікно -->
+  <div id="modal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+    <div class="bg-white rounded-2xl shadow-lg p-8 w-96 relative" onclick="event.stopPropagation()">
+      <button onclick="closeModal()" class="absolute top-3 right-3 text-gray-600 hover:text-black text-2xl">&times;</button>
+      <h2 class="text-2xl font-bold mb-4 text-center">Зворотній зв'язок</h2>
+      <form class="space-y-4" onsubmit="event.preventDefault(); alert('Дякуємо! Зв’яжемося з вами.'); closeModal();">
+        <input type="text" placeholder="Ваше ім'я" class="w-full p-3 rounded-xl border" required>
+        <input type="tel" placeholder="Ваш телефон" class="w-full p-3 rounded-xl border" required>
+        <textarea placeholder="Ваше повідомлення" class="w-full p-3 rounded-xl border" rows="4"></textarea>
+        <button type="submit" class="bg-yellow-400 text-black font-bold px-6 py-3 rounded-xl hover:bg-yellow-500 transition w-full">
+          Надіслати
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('modal');
+    function openModal() { modal.classList.remove('hidden'); }
+    function closeModal() { modal.classList.add('hidden'); }
+    modal.addEventListener('click', closeModal);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+    // Плавне включення анімацій
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll('.fade-in-up').forEach(el => {
+        el.style.opacity = "1";
+      });
+    });
+  </script>
+
+</body>
+</html>
